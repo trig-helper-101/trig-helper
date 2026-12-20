@@ -1,7 +1,13 @@
 import streamlit as st
 
-st.set_page_config(page_title="MyWeb", page_icon=":tada:", layout="wide")
-
-st.subheader("Hi click on this link for roblox")
-st.write("Click Here(https://theuselessweb.com/sites-we-lost/ducksarethebest-com/)")
-st.button("Click Me")
+st.set_page_config(page_title="MyWeb", layout="wide")
+with st.container():
+    st.subheader("I am a tweenager who likes to do math I will teach you trigonometry")
+    st.write("Lets get started!")
+with st.container():
+    st.write("---")
+    left_column, right_column = st.columns(2)
+    with left_column:
+        st.header("Trigonometry is related to triangles")
+        st.write("There are 3 main functions sine,cosine and tangent.")
+        st.write('''There is something called SOH-CAH_TOA''')
