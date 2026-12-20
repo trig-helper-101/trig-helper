@@ -10,4 +10,5 @@ with st.container():
     with left_column:
         st.header("Trigonometry is related to triangles")
         st.write("There are 3 main functions sine,cosine and tangent.")
-        st.write('''There is something called SOH-CAH_TOA''')
+        st.write("Before I go to explain them I need to tell you about")
+        
