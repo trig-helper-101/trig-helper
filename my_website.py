@@ -14,5 +14,7 @@ with st.container():
         st.write("There are 3 main functions sine,cosine, and tangent.")
         st.write("sinϴ is opposite/hypotenuse, cosϴ is adjacent/hypotenuse, and tangent is opposite/adjacent.")
         st.write("Now we can solve problems with what we know the you first problem will be hard but you will be able to get it soon.")
+    with right_column:
+        st.image("www.bbc.co.uk")
         
         
