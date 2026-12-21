@@ -15,9 +15,7 @@ with st.container():
         st.write("sinϴ is opposite/hypotenuse, cosϴ is adjacent/hypotenuse, and tangent is opposite/adjacent.")
         st.write("Now we can solve problems with what we know the you first problem will be hard but you will be able to get it soon.")
     with right_column:
-        image_url = "https://python.org/static/img/python-logo.png"
-        st.image(image_url, width=300)
-
-        
+        image_url = "https://tse4.mm.bing.net/th/id/OIP.O5CBXlDvA4AyPF3SmflIBQHaDk?r=0&pid=Api&h=220&P=0"
+        st.image(image_url,caption="Here is the visual of a triangle showing hypotenuse,adjacent,and the opposite side",width=200)
         
         
