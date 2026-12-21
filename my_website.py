@@ -13,4 +13,6 @@ with st.container():
         st.write("In trigonometry we use the greek symbol theta, and theta looks like this ϴ it is used to represent an angle.")
         st.write("There are 3 main functions sine,cosine, and tangent.")
         st.write("sinϴ is opposite/hypotenuse, cosϴ is adjacent/hypotenuse, and tangent is opposite/adjacent.")
+        st.write("Now we can solve problems with what we know the you first problem will be hard but you will be able to get it soon")
+        dfda
         
