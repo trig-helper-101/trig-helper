@@ -2,7 +2,7 @@ import streamlit as st
 
 st.set_page_config(page_title="MyWeb", layout="wide")
 with st.container():
-    st.subheader("I am a tweenager who likes to do math I will teach you trigonometry.")
+    st.subheader("I am a tweenager who likes math and I will help you with trigonometry believe or not.")
     st.write("Lets get started!")
 with st.container():
     st.write("---")
@@ -13,6 +13,6 @@ with st.container():
         st.write("In trigonometry we use the greek symbol theta, and theta looks like this ϴ it is used to represent an angle.")
         st.write("There are 3 main functions sine,cosine, and tangent.")
         st.write("sinϴ is opposite/hypotenuse, cosϴ is adjacent/hypotenuse, and tangent is opposite/adjacent.")
-        st.write("Now we can solve problems with what we know the you first problem will be hard but you will be able to get it soon")
-        dfda
+        st.write("Now we can solve problems with what we know the you first problem will be hard but you will be able to get it soon.")
+        
         
