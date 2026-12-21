@@ -2,13 +2,15 @@ import streamlit as st
 
 st.set_page_config(page_title="MyWeb", layout="wide")
 with st.container():
-    st.subheader("I am a tweenager who likes to do math I will teach you trigonometry")
+    st.subheader("I am a tweenager who likes to do math I will teach you trigonometry.")
     st.write("Lets get started!")
 with st.container():
     st.write("---")
     left_column, right_column = st.columns(2)
     with left_column:
-        st.header("Trigonometry is related to triangles")
-        st.write("There are 3 main functions sine,cosine and tangent.")
-        st.write("Before I go to explain them I need to tell you about")
+        st.header("Trigonometry is related to triangles.")
+        st.write("In a triangle there are three sides the hypotenuse, the longest side of the triangle.Then we have the opposite which is opposite to the hypotenuse.Finally we have the adjacent which is adjacent to the hypotenuse.")
+        st.write("In trigonometry we use the greek symbol theta, and theta looks like this ϴ it is used to represent an angle.")
+        st.write("There are 3 main functions sine,cosine, and tangent.")
+        st.write("sinϴ is opposite/hypotenuse, cosϴ is adjacent/hypotenuse, and tangent is opposite/adjacent.")
         
