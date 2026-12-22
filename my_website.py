@@ -14,7 +14,9 @@ with st.container():
         st.write("There are 3 main functions sine,cosine, and tangent.")
         st.write("sinϴ is opposite/hypotenuse, cosϴ is adjacent/hypotenuse, and tangent is opposite/adjacent.")
         st.write("Now we can solve problems with what we know the you first problem will be hard but you will be able to get it soon.")
-        st.write("Now the first problem is the image on the right take a look at it see if you can solve it with our formulas")
+        st.write("Now the first problem is the image on the bottom take a look at it see if you can solve it with our formulas.")
+         image_url_2 = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfBSprbeDfVHRlxqpVXumgMnO1vaOi51DwDcz-TSRAcg&s=10"
+         st.image(image_url_2,caption="Here's our first problem",width=500)
     with right_column:
         image_url = "https://tse4.mm.bing.net/th/id/OIP.O5CBXlDvA4AyPF3SmflIBQHaDk?r=0&pid=Api&h=220&P=0"
         st.image(image_url,caption="Here is the visual of a triangle showing hypotenuse,adjacent,and the opposite side.",width=750)
