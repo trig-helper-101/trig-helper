@@ -23,3 +23,4 @@ with st.container():
     with right_column:
         image_url = "https://tse4.mm.bing.net/th/id/OIP.O5CBXlDvA4AyPF3SmflIBQHaDk?r=0&pid=Api&h=220&P=0"
         st.image(image_url,caption="Here is the visual of a triangle showing hypotenuse,adjacent,and the opposite side.",width=750)
+        st.write("[Click For Trig Calculator](https://www.calculator.net/scientific-calculator.html)")
