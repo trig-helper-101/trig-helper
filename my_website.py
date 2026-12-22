@@ -17,11 +17,8 @@ with st.container():
         st.write("Now the first problem is the image on the bottom take a look at it see if you can solve it with our formulas.")
         image_url_2 = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfBSprbeDfVHRlxqpVXumgMnO1vaOi51DwDcz-TSRAcg&s=10"
         st.image(image_url_2,caption="Here's our first problem",width=500)
+        st.write("There are sides y and x for now let find y because finding x is more complex first lets start with x which is the hypotenuse.")
+        st.write("Lets says that y = h and h stands for the hypotenuse since 2 is the opposite we use sinϴ = o/h, but if you notice something if you multiply both sides by h you get hsinϴ = o and if you divide both sides by sinϴ you get o/sinϴ = h")
     with right_column:
         image_url = "https://tse4.mm.bing.net/th/id/OIP.O5CBXlDvA4AyPF3SmflIBQHaDk?r=0&pid=Api&h=220&P=0"
         st.image(image_url,caption="Here is the visual of a triangle showing hypotenuse,adjacent,and the opposite side.",width=750)
-        image_url_2 = "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRfBSprbeDfVHRlxqpVXumgMnO1vaOi51DwDcz-TSRAcg&s=10"
-        st.image(image_url_2,caption="Here's our first problem",width=500)
-        
-        
-        
